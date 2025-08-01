@@ -1,0 +1,76 @@
+.animated-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 400px;
+  height: 550px; /* ⬅️ Increase overall card height */
+  margin: 1rem auto;
+}
+
+.card-img-container {
+  width: 100%;
+  height: 300px; /* ⬅️ Make image area taller */
+  overflow: hidden;
+}
+
+.card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /* Or "cover" if you want it to fill the box */
+  transition: transform 0.3s ease-in-out;
+  display: block;
+}
+
+.card-content {
+  padding: 1rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+.card-meta {
+  font-size: 0.95rem;
+  color: #f2711c;
+  font-style: italic;
+}
+
+.card-buttons {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+/* Responsive layout for smaller screens */
+@media (max-width: 768px) {
+  .animated-card {
+    max-width: 100%;
+    height: auto; /* Allow flexible height on small devices */
+  }
+
+  .card-img-container {
+    height: 220px;
+  }
+
+  .card-title {
+    font-size: 1rem;
+  }
+
+  .card-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
